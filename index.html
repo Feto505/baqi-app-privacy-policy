@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سياسة الخصوصية | Privacy Policy — BAQI | باقي</title>
+  <meta name="description" content="Official Privacy Policy for BAQI (باقي) mobile application (emind.baqi.com) — 100% local, private expiry & renewal date tracker." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --deep-navy: #10243A;
+      --primary-blue: #2864B4;
+      --sky-blue: #75B7E8;
+      --soft-bg: #EAF3FB;
+      --surface: #FFFFFF;
+      --surface-alt: #F4F9FE;
+      --border: #D6E6F5;
+      --text-main: #10243A;
+      --text-muted: #546A82;
+      --safe: #16A36D;
+      --safe-bg: #E5F7F0;
+      --shadow: 0 14px 36px rgba(16, 36, 58, 0.08);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --soft-bg: #0A1624;
+        --surface: #132840;
+        --surface-alt: #18324F;
+        --border: #234468;
+        --text-main: #F3F8FD;
+        --text-muted: #9CB4CC;
+        --safe-bg: #10382C;
+        --shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: var(--soft-bg);
+      color: var(--text-main);
+      font-family: 'Tajawal', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.75;
+      padding-bottom: 64px;
+    }
+
+    .en-block {
+      font-family: 'Inter', sans-serif;
+      direction: ltr;
+      text-align: left;
+    }
+
+    .ar-block {
+      font-family: 'Tajawal', sans-serif;
+      direction: rtl;
+      text-align: right;
+    }
+
+    header.hero {
+      background: linear-gradient(135deg, #75B7E8 0%, #2864B4 52%, #10243A 100%);
+      color: #FFFFFF;
+      padding: 48px 20px 68px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-inner {
+      max-width: 880px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 2;
+    }
+
+    .logo-box {
+      width: 76px;
+      height: 76px;
+      margin: 0 auto 16px;
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(10px);
+      border: 1.5px solid rgba(255, 255, 255, 0.32);
+      border-radius: 22px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 12px 28px rgba(16, 36, 58, 0.25);
+    }
+
+    .brand-title {
+      font-size: 1.95rem;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      margin-bottom: 6px;
+    }
+
+    .tagline {
+      font-size: 1.02rem;
+      opacity: 0.92;
+      margin-bottom: 20px;
+    }
+
+    .nav-bar {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      background: rgba(16, 36, 58, 0.28);
+      padding: 6px;
+      border-radius: 16px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+    }
+
+    .nav-btn {
+      background: transparent;
+      color: #FFFFFF;
+      border: none;
+      padding: 8px 18px;
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 0.92rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 0.2s ease;
+    }
+
+    .nav-btn.active,
+    .nav-btn:hover {
+      background: #FFFFFF;
+      color: #10243A;
+    }
+
+    main.container {
+      max-width: 880px;
+      margin: -34px auto 0;
+      padding: 0 20px;
+      position: relative;
+      z-index: 3;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 32px;
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 22px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .privacy-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--safe-bg);
+      color: var(--safe);
+      font-weight: 700;
+      font-size: 0.88rem;
+      padding: 7px 14px;
+      border-radius: 999px;
+    }
+
+    .meta-info {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      font-family: 'Inter', 'Tajawal', sans-serif;
+    }
+
+    h1 {
+      font-size: 1.65rem;
+      margin-bottom: 12px;
+      color: var(--text-main);
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      margin: 24px 0 10px;
+      color: var(--primary-blue);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      h2 {
+        color: var(--sky-blue);
+      }
+    }
+
+    p {
+      margin-bottom: 12px;
+      color: var(--text-muted);
+    }
+
+    ul {
+      padding-inline-start: 22px;
+      margin-bottom: 14px;
+      color: var(--text-muted);
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    strong {
+      color: var(--text-main);
+    }
+
+    .highlight-box {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px 20px;
+      margin: 16px 0;
+    }
+
+    code {
+      font-family: 'Inter', monospace;
+      background: var(--surface-alt);
+      padding: 2px 7px;
+      border-radius: 6px;
+      font-size: 0.88em;
+      color: var(--primary-blue);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      code {
+        color: var(--sky-blue);
+      }
+    }
+
+    a {
+      color: var(--primary-blue);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      a {
+        color: var(--sky-blue);
+      }
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin-top: 28px;
+      padding: 0 20px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 18px;
+      justify-content: center;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 600px) {
+      .card {
+        padding: 22px 18px;
+      }
+      .brand-title {
+        font-size: 1.55rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="logo-box" aria-label="BAQI Logo">
+        <svg width="48" height="48" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M30 77V23H52C69 23 69 50 50 50H30" stroke="white" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M40.7 55.8A16.5 16.5 0 1 1 43.3 75.7" stroke="white" stroke-width="7.6" stroke-linecap="round"/>
+          <path d="M48 64.3L54.2 70L66.2 56.4" stroke="#B7E1FF" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div class="brand-title">BAQI | باقي</div>
+      <div class="tagline">لا تدع شيئًا ينتهي دون أن تنتبه • Stay Ahead of Every Date</div>
+      <nav class="nav-bar" aria-label="Language & Page Switcher">
+        <button type="button" class="nav-btn active" id="btn-both" onclick="setLang('both')">العربية + English</button>
+        <button type="button" class="nav-btn" id="btn-ar" onclick="setLang('ar')">العربية فقط</button>
+        <button type="button" class="nav-btn" id="btn-en" onclick="setLang('en')">English Only</button>
+        <a class="nav-btn" href="terms.html">الشروط • Terms</a>
+        <a class="nav-btn" href="security.html">الأمان • Security</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ARABIC PRIVACY POLICY -->
+    <section class="card ar-block" id="section-ar">
+      <div class="badge-row">
+        <span class="privacy-pill">🔒 محلي وخاص 100% — بدون جمع بيانات</span>
+        <span class="meta-info">تاريخ السريان: 21 ديسمبر 2026 | الحزمة: <code>emind.baqi.com</code></span>
+      </div>
+
+      <h1>سياسة الخصوصية لتطبيق باقي (BAQI)</h1>
+      <p>
+        مرحبًا بك في تطبيق <strong>باقي (BAQI)</strong> (المعرّف البرمجي للحزمة: <code>emind.baqi.com</code>).
+        نحن نضع خصوصيتك في مقدمة أولوياتنا؛ فقد صُمّم التطبيق ليعمل <strong>محليًا بالكامل على جهازك</strong> لمساعدتك في تتبع تواريخ الانتهاء ومواعيد التجديد والتذكيرات دون الحاجة لإنشاء حساب أو إرسال بياناتك إلى أي خادم خارجي.
+      </p>
+
+      <div class="highlight-box">
+        <strong>ملخص سريع:</strong> تطبيق <strong>باقي</strong> لا يجمع، ولا يخزن على خوادم خارجية، ولا يبيع، ولا يشارك أي بيانات شخصية أو صور أو عناصر تدخلها مع أي طرف ثالث. جميع بياناتك تبقى محفوظة داخل ذاكرة هاتفك فقط.
+      </div>
+
+      <h2>1. البيانات التي تدخلها في التطبيق (التخزين المحلي فقط)</h2>
+      <p>عند استخدامك لتطبيق باقي، يمكنك إدخال معلومات مثل:</p>
+      <ul>
+        <li>أسماء العناصر والمنتجات والوثائق وأوصافها وتواريخ انتهائها أو تجديدها.</li>
+        <li>التصنيفات وأماكن الحفظ وسجل التجديدات ومواعيد التنبيهات.</li>
+        <li>صور اختيارية للعناصر (في حال اخترت إرفاق صورة للعنصر).</li>
+      </ul>
+      <p>
+        يتم حفظ جميع هذه المعلومات <strong>حصريًا في قاعدة بيانات محلية (SQLite) داخل جهازك</strong>، ولا يملك مطور التطبيق أو أي جهة خارجية أي وصول إليها.
+      </p>
+
+      <h2>2. الأذونات والصلاحيات التي يطلبها التطبيق ولماذا نستخدمها</h2>
+      <p>لا يطلب التطبيق سوى الصلاحيات الضرورية لتشغيل وظائفه الأساسية على جهازك:</p>
+      <ul>
+        <li><strong>الكاميرا ومعرض الصور (اختياري):</strong> تُستخدم فقط عندما تختار بنفسك التقاط صورة أو إرفاق صورة لعنصر داخل التطبيق. تُحفظ الصور محليًا على جهازك ولا يتم رفعها لأي خادم.</li>
+        <li><strong>الإشعارات والمنبهات الدقيقة (<code>POST_NOTIFICATIONS</code> و <code>SCHEDULE_EXACT_ALARM</code>):</strong> تُستخدم لإرسال تذكيرات محلية على جهازك قبل انتهاء صلاحية عناصرك في الوقت الذي تحدده، حتى في حال عدم الاتصال بالإنترنت.</li>
+        <li><strong>إعادة جدولة التنبيهات بعد تشغيل الجهاز (<code>RECEIVE_BOOT_COMPLETED</code>):</strong> تُستخدم فقط لإعادة تفعيل تنبيهاتك المحلية المحفوظة تلقائيًا عند إطفاء الهاتف وإعادة تشغيله.</li>
+        <li><strong>الإنترنت (<code>INTERNET</code>):</strong> قد يُستخدم لتحميل موارد الخطوط القياسية عند الحاجة فقط، ولا يُستخدم مطلقًا لتتبع المستخدم أو إرسال بياناته.</li>
+      </ul>
+
+      <h2>3. مشاركة البيانات والجهات الخارجية والإعلانات</h2>
+      <ul>
+        <li>لا يحتوي التطبيق على أي إعلانات تجارية أو أدوات تتبع إعلانية.</li>
+        <li>لا يستخدم التطبيق أي خوادم سحابية لجمع بيانات المستخدمين في هذا الإصدار.</li>
+        <li>لا تتم مشاركة أو بيع أو نقل أي بيانات لأي طرف ثالث تحت أي ظرف.</li>
+      </ul>
+
+      <h2>4. التحكم في بياناتك وحذفها</h2>
+      <p>أنت المالك الوحيد لبياناتك وتملك السيطرة الكاملة عليها في أي وقت:</p>
+      <ul>
+        <li>يمكنك تعديل أو حذف أي عنصر أو صورة أو سجل تنبيهات مباشرة من داخل التطبيق.</li>
+        <li>عند مسح بيانات التطبيق من إعدادات الهاتف أو إلغاء تثبيت تطبيق <strong>باقي</strong> من جهازك، يتم حذف جميع البيانات المحلية المرتبطة به نهائيًا من الجهاز.</li>
+      </ul>
+
+      <h2>5. خصوصية الأطفال</h2>
+      <p>
+        تطبيق باقي آمن لجميع الفئات العمرية، وبما أنه لا يجمع أو يرسل أي معلومات شخصية من أي مستخدم، فإنه لا يجمع أي بيانات تتعلق بالأطفال دون سن 13 عامًا.
+      </p>
+
+      <h2>6. التحديثات على سياسة الخصوصية</h2>
+      <p>
+        قد نقوم بتحديث سياسة الخصوصية هذه مستقبلًا في حال إضافة مزايا اختيارية جديدة (مثل النسخ الاحتياطي السحابي الاختياري). سيتم نشر أي تحديث على هذه الصفحة مع تحديث تاريخ السريان أعلاه.
+      </p>
+
+      <h2>7. التواصل معنا</h2>
+      <p>
+        إذا كان لديك أي استفسار أو ملاحظة حول سياسة الخصوصية أو تطبيق <strong>باقي (BAQI)</strong>، يسعدنا تواصلك معنا عبر:
+      </p>
+      <ul>
+        <li>صفحة الدعم والتواصل الرسمية: <a href="https://github.com/Feto505/baqi-app-privacy-policy/issues" target="_blank" rel="noopener">github.com/Feto505/baqi-app-privacy-policy/issues</a></li>
+      </ul>
+    </section>
+
+    <!-- ENGLISH PRIVACY POLICY -->
+    <section class="card en-block" id="section-en" lang="en" dir="ltr">
+      <div class="badge-row">
+        <span class="privacy-pill">🔒 100% Local &amp; Private — Zero Data Collection</span>
+        <span class="meta-info">Effective Date: December 21, 2026 | Package: <code>emind.baqi.com</code></span>
+      </div>
+
+      <h1>Privacy Policy for BAQI</h1>
+      <p>
+        Welcome to <strong>BAQI | باقي</strong> (Android Package ID: <code>emind.baqi.com</code>).
+        Your privacy is foundational to how BAQI is built. BAQI is designed as an <strong>offline-first, 100% local utility</strong> for tracking expiry dates, renewal deadlines, and reminders — with no user accounts, no cloud tracking, and no external servers.
+      </p>
+
+      <div class="highlight-box">
+        <strong>Quick Summary:</strong> <strong>BAQI</strong> does not collect, transmit, store on external servers, sell, or share any personal data, photos, or tracked items with us or any third party. Everything you enter stays strictly on your device.
+      </div>
+
+      <h2>1. Information You Enter (Stored Locally Only)</h2>
+      <p>While using BAQI, you may create and store records such as:</p>
+      <ul>
+        <li>Item names, descriptions, categories, storage locations, and expiry or renewal dates.</li>
+        <li>Reminder preferences, notification logs, and renewal history records.</li>
+        <li>Optional item photos attached from your camera or photo library.</li>
+      </ul>
+      <p>
+        All of this data is stored <strong>exclusively in a local SQLite database on your device</strong>. Neither the developer nor any third party has access to your records.
+      </p>
+
+      <h2>2. App Permissions &amp; How They Are Used</h2>
+      <p>BAQI requests only the minimum device permissions required for its features to work:</p>
+      <ul>
+        <li><strong>Camera &amp; Photo Library (Optional):</strong> Used strictly when you choose to take or attach a photo to an item. Photos remain stored locally on your device and are never uploaded anywhere.</li>
+        <li><strong>Notifications &amp; Exact Alarms (<code>POST_NOTIFICATIONS</code>, <code>SCHEDULE_EXACT_ALARM</code>):</strong> Used strictly on-device to deliver local expiry and renewal reminder alerts at the times you schedule, even when offline.</li>
+        <li><strong>Boot Completed (<code>RECEIVE_BOOT_COMPLETED</code>):</strong> Used solely to restore your scheduled local reminders automatically after your phone restarts.</li>
+        <li><strong>Internet (<code>INTERNET</code>):</strong> Used only if standard typography font assets need to be fetched; never used for analytics, telemetry, or transmitting user data.</li>
+      </ul>
+
+      <h2>3. Data Sharing, Analytics &amp; Third Parties</h2>
+      <ul>
+        <li>BAQI contains <strong>no third-party advertisements</strong> and uses no advertising identifiers.</li>
+        <li>BAQI includes <strong>no analytics or behavioral tracking SDKs</strong>.</li>
+        <li>No user data is ever transmitted, sold, rented, or disclosed to third parties.</li>
+      </ul>
+
+      <h2>4. Data Retention &amp; Deletion</h2>
+      <p>You have complete control over your data at all times:</p>
+      <ul>
+        <li>You can view, edit, or permanently delete any item, photo, category, or notification log directly inside the app.</li>
+        <li>Clearing the app's storage in Android Settings or uninstalling <strong>BAQI</strong> permanently deletes all local app data from your device.</li>
+      </ul>
+
+      <h2>5. Children's Privacy</h2>
+      <p>
+        BAQI does not collect personal information from anyone, including children under the age of 13, and complies fully with Google Play Families and COPPA requirements regarding non-collection of personal data.
+      </p>
+
+      <h2>6. Changes to This Privacy Policy</h2>
+      <p>
+        If future versions of BAQI introduce optional features (such as user-initiated backup or cloud sync), we will update this Privacy Policy and revise the Effective Date at the top of this page before those features take effect.
+      </p>
+
+      <h2>7. Contact Us</h2>
+      <p>
+        If you have any questions or concerns regarding this Privacy Policy or the <strong>BAQI</strong> mobile app, please contact us at:
+      </p>
+      <ul>
+        <li>Official Support &amp; Contact Page: <a href="https://github.com/Feto505/baqi-app-privacy-policy/issues" target="_blank" rel="noopener">github.com/Feto505/baqi-app-privacy-policy/issues</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="index.html">سياسة الخصوصية • Privacy Policy</a>
+      <span>•</span>
+      <a href="terms.html">شروط الاستخدام • Terms of Use</a>
+      <span>•</span>
+      <a href="security.html">الأمان • Data Safety</a>
+      <span>•</span>
+      <a href="https://github.com/Feto505/baqi-app-privacy-policy" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <div>© 2026 BAQI | باقي (<code>emind.baqi.com</code>). All rights reserved.</div>
+  </footer>
+
+  <script>
+    function setLang(mode) {
+      var ar = document.getElementById('section-ar');
+      var en = document.getElementById('section-en');
+      document.getElementById('btn-both').classList.toggle('active', mode === 'both');
+      document.getElementById('btn-ar').classList.toggle('active', mode === 'ar');
+      document.getElementById('btn-en').classList.toggle('active', mode === 'en');
+      ar.style.display = (mode === 'en') ? 'none' : 'block';
+      en.style.display = (mode === 'ar') ? 'none' : 'block';
+    }
+  </script>
+</body>
+</html>

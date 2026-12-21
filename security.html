@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الأمان وحماية البيانات | Data Safety &amp; Security — BAQI | باقي</title>
+  <meta name="description" content="Data Safety and Security practices for BAQI (باقي) mobile application (emind.baqi.com)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --deep-navy: #10243A;
+      --primary-blue: #2864B4;
+      --sky-blue: #75B7E8;
+      --soft-bg: #EAF3FB;
+      --surface: #FFFFFF;
+      --surface-alt: #F4F9FE;
+      --border: #D6E6F5;
+      --text-main: #10243A;
+      --text-muted: #546A82;
+      --safe: #16A36D;
+      --safe-bg: #E5F7F0;
+      --shadow: 0 14px 36px rgba(16, 36, 58, 0.08);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --soft-bg: #0A1624;
+        --surface: #132840;
+        --surface-alt: #18324F;
+        --border: #234468;
+        --text-main: #F3F8FD;
+        --text-muted: #9CB4CC;
+        --safe-bg: #10382C;
+        --shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--soft-bg);
+      color: var(--text-main);
+      font-family: 'Tajawal', 'Inter', sans-serif;
+      line-height: 1.75;
+      padding-bottom: 64px;
+    }
+    .en-block { font-family: 'Inter', sans-serif; direction: ltr; text-align: left; }
+    .ar-block { font-family: 'Tajawal', sans-serif; direction: rtl; text-align: right; }
+
+    header.hero {
+      background: linear-gradient(135deg, #75B7E8 0%, #2864B4 52%, #10243A 100%);
+      color: #FFFFFF;
+      padding: 44px 20px 64px;
+      text-align: center;
+    }
+    .brand-title { font-size: 1.85rem; font-weight: 800; margin-bottom: 6px; }
+    .tagline { font-size: 1rem; opacity: 0.92; margin-bottom: 18px; }
+    .nav-bar {
+      display: inline-flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      background: rgba(16, 36, 58, 0.28);
+      padding: 6px;
+      border-radius: 16px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+    }
+    .nav-btn {
+      color: #FFFFFF;
+      padding: 8px 18px;
+      border-radius: 12px;
+      font-size: 0.92rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .nav-btn.active, .nav-btn:hover { background: #FFFFFF; color: #10243A; }
+
+    main.container {
+      max-width: 880px;
+      margin: -32px auto 0;
+      padding: 0 20px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 32px;
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+    }
+    .privacy-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--safe-bg);
+      color: var(--safe);
+      font-weight: 700;
+      font-size: 0.88rem;
+      padding: 7px 14px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    h1 { font-size: 1.55rem; margin-bottom: 12px; }
+    h2 { font-size: 1.15rem; margin: 20px 0 8px; color: var(--primary-blue); }
+    @media (prefers-color-scheme: dark) { h2 { color: var(--sky-blue); } }
+    p, li { color: var(--text-muted); margin-bottom: 10px; }
+    ul { padding-inline-start: 22px; }
+    code {
+      font-family: 'Inter', monospace;
+      background: var(--surface-alt);
+      padding: 2px 7px;
+      border-radius: 6px;
+      font-size: 0.88em;
+      color: var(--primary-blue);
+    }
+    @media (prefers-color-scheme: dark) { code { color: var(--sky-blue); } }
+    a { color: var(--primary-blue); text-decoration: none; font-weight: 600; }
+    @media (prefers-color-scheme: dark) { a { color: var(--sky-blue); } }
+    footer { text-align: center; color: var(--text-muted); font-size: 0.9rem; margin-top: 24px; }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="brand-title">BAQI | باقي</div>
+    <div class="tagline">الأمان وحماية البيانات • Data Safety &amp; Security</div>
+    <nav class="nav-bar">
+      <a class="nav-btn" href="index.html">سياسة الخصوصية • Privacy</a>
+      <a class="nav-btn" href="terms.html">شروط الاستخدام • Terms</a>
+      <a class="nav-btn active" href="security.html">الأمان • Data Safety</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card ar-block">
+      <div class="privacy-pill">🛡️ معايير أمان البيانات المتوافقة مع Google Play</div>
+      <h1>الأمان وحماية البيانات في تطبيق باقي (BAQI)</h1>
+      <p>يعتمد تطبيق <strong>باقي (BAQI)</strong> (<code>emind.baqi.com</code>) مبدأ <strong>الأمان بالتصميم (Privacy &amp; Security by Design)</strong> لضمان بقاء جميع معلوماتك محمية تحت سيطرتك وحدك:</p>
+
+      <h2>1. العزل المحلي للبيانات (Android App Sandbox)</h2>
+      <ul>
+        <li>تُحفظ قاعدة البيانات المحلية (<code>SQLite</code>) والصور المرفقة داخل المساحة المعزولة والخاصة بالتطبيق في نظام أندرويد (Application Sandbox)، بحيث لا يمكن للتطبيقات الأخرى الوصول إليها.</li>
+        <li>لا يتم إنشاء أي اتصال بخوادم خارجية لنقل أو نسخ بياناتك الشخصية.</li>
+      </ul>
+
+      <h2>2. إفصاح أمان البيانات لمتجر Google Play (Data Safety)</h2>
+      <ul>
+        <li><strong>جمع البيانات (Data Collection):</strong> لا يجمع التطبيق أي بيانات شخصية أو حساسة أو معرّفات جهاز.</li>
+        <li><strong>مشاركة البيانات (Data Sharing):</strong> لا يشارك التطبيق أي بيانات مع أي جهة خارجية أو شبكات إعلانية.</li>
+        <li><strong>التنبيهات المحلية:</strong> تعمل جميع التذكيرات عبر نظام جدولة المنبهات المحلي في جهازك دون الحاجة لخدمات إشعارات سحابية خارجية.</li>
+      </ul>
+
+      <h2>3. التحكم والحذف الفوري</h2>
+      <p>يمكنك حذف أي عنصر أو سجل أو صورة فورًا من داخل التطبيق، كما يمكنك حذف جميع البيانات نهائيًا بمسح بيانات التطبيق أو إلغاء تثبيته من جهازك.</p>
+
+      <h2>4. الإبلاغ عن ملاحظات الأمان</h2>
+      <p>للإبلاغ عن أي استفسار تقني أو أمني، يرجى التواصل عبر صفحة الدعم الرسمية: <a href="https://github.com/Feto505/baqi-app-privacy-policy/issues" target="_blank" rel="noopener">github.com/Feto505/baqi-app-privacy-policy/issues</a></p>
+    </section>
+
+    <section class="card en-block" lang="en" dir="ltr">
+      <div class="privacy-pill">🛡️ Google Play Data Safety &amp; Security Disclosure</div>
+      <h1>Data Safety &amp; Security — BAQI</h1>
+      <p><strong>BAQI | باقي</strong> (<code>emind.baqi.com</code>) follows strict <strong>Security &amp; Privacy by Design</strong> principles so your information never leaves your control:</p>
+
+      <h2>1. Isolated On-Device Storage (OS Sandboxing)</h2>
+      <ul>
+        <li>All tracked items, reminders, renewal records, and optional item photos are stored inside Android's private, OS-protected Application Sandbox using SQLite.</li>
+        <li>Other installed apps cannot access BAQI's private database directory.</li>
+      </ul>
+
+      <h2>2. Google Play Data Safety Summary</h2>
+      <ul>
+        <li><strong>Data Collected:</strong> None. BAQI collects zero personal, financial, location, or device-identifier data.</li>
+        <li><strong>Data Shared:</strong> None. Zero data is shared with third parties, analytics providers, or ad networks.</li>
+        <li><strong>Offline Reminders:</strong> All expiry reminders run locally via Android's native scheduling APIs without external push servers.</li>
+      </ul>
+
+      <h2>3. User Control &amp; Permanent Deletion</h2>
+      <p>Users can permanently delete individual items, photos, or notification history inside the app at any time, or wipe all data immediately by clearing app storage or uninstalling BAQI.</p>
+
+      <h2>4. Security Contact</h2>
+      <p>To report a security question or concern, contact us via our official support page: <a href="https://github.com/Feto505/baqi-app-privacy-policy/issues" target="_blank" rel="noopener">github.com/Feto505/baqi-app-privacy-policy/issues</a></p>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 BAQI | باقي (emind.baqi.com). <a href="index.html">Privacy Policy</a> • <a href="terms.html">Terms</a>
+  </footer>
+</body>
+</html>
